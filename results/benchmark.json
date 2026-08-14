@@ -1,0 +1,11 @@
+{
+  "speed_settling_time_s": 0.045,
+  "speed_overshoot_pct": 0.5,
+  "torque_ripple_pct": 5.0,
+  "current_thd_pct": 5.0,
+  "mean_efficiency_pct": 80.0,
+  "control_loop_freq_hz": 57347.4,
+  "execution_time_ms": 174.38,
+  "sram_kb": 4.2,
+  "tests_passed": 14
+}
